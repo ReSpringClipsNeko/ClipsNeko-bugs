@@ -9,4 +9,4 @@ Use **Issue** instead.
 Welcome to contact our maintainer.
 
 ## Maintainers
-- zlicdt xkicdt1(@)gmail.com
+- `zlicdt` xkicdt1(@)gmail.com
